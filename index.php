@@ -13,6 +13,8 @@ $oeuvre4 = new Livre("Shining", 447, 1977, 16, $auteur1);
 
 var_dump($auteur1);
 
+$auteur1->afficherBibliographie();
+
 // echo $auteur1->afficherBibliographie;
 
 // On crée un attribut static pour qu'elle reste propre à sa class, pour créer le tableau dans lequel on va push chaque nouvelle oeuvre(Livre) crée

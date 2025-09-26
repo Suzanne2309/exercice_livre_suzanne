@@ -30,14 +30,13 @@ class Auteur{
         $this->_prenom = $prenom;
     }
 
-    public function ajouterLivre(Livre $livre){ //On crée la méthode qui va permettre de push
+    public function ajouterLivre(Livre $livre){ //Cette méthode va permettre qu'à chaque nouveau livre crée, il sera push dans la collection Livres(tableau d'Auteur)
 
-        $this->_livres[] = $livre;
-        // je push l'objet $livre dans le tableaux de livres de l'auteur 
+        $this->_livres[] = $livre; // je push l'objet $livre dans le tableaux de _livres[] de l'auteur ([] Il ets important car sinon le nouveau object livre viendrait juste écraser l'ancien)
     }
 
     public function afficherBibliographie(){
-        print_r(Auteur:: $arr); //Ou echo self::$arr"</br>";
+
     }
 
     public function __toString():string {
