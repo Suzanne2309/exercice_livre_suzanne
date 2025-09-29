@@ -45,7 +45,7 @@ class Auteur{
     }
 
     public function calculAge(){
-        $birth_date = self::getAnNaissance(); //on récupère la date de naissance de l'auteur
+        $birth_date = $this->getAnNaissance(); //on récupère la date de naissance de l'auteur
         $actual_date = date("Y-m-d"); //on utilise la fonction
         $birth_date_obj = new DateTime($birth_date);
         $actual_date_obj = new DateTime($actual_date);
@@ -55,10 +55,14 @@ class Auteur{
     }
 
     public function afficherBibliographie(){
-
+        $resultat = ""; //On crée la variable resultat avec une chaîne vide ("rien à l'intérieur" = vide )
+        forEach($this->_livres as $livre) { //Pour chaque Livre du tableau livres
+            $resultat .= $livre . "<br>"; // On appelle la variable resultat, et on ajoute le toString du livre en tant que chaîne de charactère. ".=" est un opérateur de concaténation qui permet de relier resultat et livre ici
+        }
+        return $resultat; //On appel le return en dehors de la fonction forEach, car si on le met à l'intérieur de la boucle, la fonction va s'arrêter au premier livre affiché. et on pense à afficher le résultat
     }
 
     public function __toString():string {
-        return "Livres de " . $this->_nom . " " . $this->_prenom . ", " . $this->calculAge() . " ";
+        return "Livres de " . $this->_nom . " " . $this->_prenom . ", " . $this->calculAge() . " :<br> " . $this->afficherBibliographie() . "";
     }
 };

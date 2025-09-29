@@ -46,9 +46,16 @@ class Livre{
     public function setPrix(){
         $this->_prix = $prix;
     }
+    /* Auteur */
+    public function getAuteur(){
+        return $this->_auteur;
+    }
+    public function setTitulaire(){
+        $this->_auteur = $auteur;
+    }
 
     //On définit la méthode magique toString
     public function __toString():string {
         return "" . $this->_titre . " (" . $this->_anParution . ") : " . $this->_nbPages . " pages / " . $this->_prix . " € <br>";
     }
-};
+}

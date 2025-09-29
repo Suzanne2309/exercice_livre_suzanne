@@ -5,17 +5,13 @@ include "Auteur.php";
 
 $auteur1 = new Auteur("King", "Stephen", "1947-09-21"); //On crée l'auteur avant ces livres
 
-$oeuvre1 = new Livre("Ca", 1138, 1986, 20, $auteur1);
-$oeuvre2 = new Livre("Simetierre", 374, 1983, 15, $auteur1);
-$oeuvre3 = new Livre("Le Fléau", 823, 1978, 14, $auteur1);
-$oeuvre4 = new Livre("Shining", 447, 1977, 16, $auteur1);
-
-
-var_dump($auteur1);
-
-$auteur1->afficherBibliographie();
+$livre1 = new Livre("Ca", 1138, 1986, 20, $auteur1);
+$livre2 = new Livre("Simetierre", 374, 1983, 15, $auteur1);
+$livre3 = new Livre("Le Fléau", 823, 1978, 14, $auteur1);
+$livre4 = new Livre("Shining", 447, 1977, 16, $auteur1);
 
 echo $auteur1;
+echo $auteur1->afficherBibliographie();
 
 // echo $auteur1->afficherBibliographie;
 
